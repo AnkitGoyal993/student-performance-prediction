@@ -1,0 +1,21 @@
+# Node
+node_modules
+.next
+dist
+
+# Python
+venv
+__pycache__
+*.pyc
+
+# ML
+*.joblib
+*.pkl
+
+# Git
+.git
+.gitignore
+
+# Env
+.env
+.env.*
